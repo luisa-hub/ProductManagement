@@ -1,0 +1,6 @@
+@ProductManagementMVC_HostAddress = http://localhost:5285
+
+GET {{ProductManagementMVC_HostAddress}}/productmanagement/
+Accept: application/json
+
+###
